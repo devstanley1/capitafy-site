@@ -1,5 +1,5 @@
 (function(){
-  var WA="5586999846614";
+  var WA="553384143561";
   var state={servico:"um site para o meu negócio",negocio:"clínica/saúde",empresa:""};
   var bubble=document.getElementById("bubble"),send=document.getElementById("sendWa"),floatBtn=document.getElementById("waFloat");
   function message(){
