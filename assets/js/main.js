@@ -21,6 +21,16 @@
       group.querySelectorAll(".opt").forEach(function(b){b.classList.remove("sel")});
       btn.classList.add("sel");
       state[group.dataset.group]=btn.dataset.value;
+      var outro=group.parentElement.querySelector(".outro-input");
+      if(outro){outro.hidden=!btn.dataset.outro;if(btn.dataset.outro){outro.focus();if(outro.value.trim())state[group.dataset.group]=outro.value.trim()}}
+      render();
+    });
+  });
+  document.querySelectorAll(".outro-input").forEach(function(inp){
+    inp.addEventListener("input",function(){
+      var group=inp.parentElement.querySelector(".options");
+      var sel=group.querySelector(".opt.sel");
+      if(sel&&sel.dataset.outro)state[group.dataset.group]=inp.value.trim()||sel.dataset.value;
       render();
     });
   });
