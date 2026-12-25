@@ -1,4 +1,14 @@
 (function(){
+  var themeBtn=document.getElementById("themeToggle");
+  if(themeBtn){
+    themeBtn.addEventListener("click",function(){
+      var next=document.documentElement.dataset.theme==="light"?"dark":"light";
+      document.documentElement.dataset.theme=next;
+      try{localStorage.setItem("capitafy-theme",next)}catch(e){}
+      var meta=document.querySelector('meta[name="theme-color"]');
+      if(meta)meta.setAttribute("content",next==="light"?"#f4efe4":"#16110b");
+    });
+  }
   var WA="553384143561";
   var state={servico:"um site para o meu negócio",negocio:"clínica/saúde",empresa:""};
   var bubble=document.getElementById("bubble"),send=document.getElementById("sendWa"),floatBtn=document.getElementById("waFloat");
