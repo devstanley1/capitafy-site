@@ -23,7 +23,7 @@
     var msg=message();
     bubble.textContent=msg;
     var url="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);
-    send.href=url;floatBtn.href=url;
+    send.href=url;if(floatBtn)floatBtn.href=url;
   }
   document.querySelectorAll(".options").forEach(function(group){
     group.addEventListener("click",function(e){
