@@ -349,3 +349,23 @@ html[data-theme="light"] .step .num,
 html[data-theme="light"] .marquee-track span::after{color:#ff7a45}
 html[data-theme="light"] #como-funciona .eyebrow::before{background:#ff7a45}
 html[data-theme="light"] .foot-links a:hover{border-color:#ff7a45;color:#ff7a45}
+
+/* Prévia anti-cara-de-IA 29/12 */
+.hero{padding:132px 0 0;background:var(--flame);color:var(--cream)}
+.hero .lead,.hero-note{color:#ffe3d3}
+.hero .grad-text{color:#1a140d}
+.hero h1{font-size:clamp(3rem,7.2vw,5.6rem);margin-top:0}
+.hero-grid{grid-template-columns:1.05fr .95fr;align-items:end}
+.hero-art img{width:min(470px,88vw)}
+.hero-art::before{display:none}
+.float-card{display:none}
+.hero .btn-primary{background:#1a140d;color:var(--cream)}
+.cards{grid-template-columns:repeat(12,1fr)}
+.card:nth-child(1){grid-column:1/8}
+.card:nth-child(2){grid-column:8/13;margin-top:64px}
+.card:nth-child(3){grid-column:3/11}
+.final-social{margin-top:22px}
+.final-social a{text-decoration:underline;font-weight:800}
+@media(max-width:920px){.hero-grid{grid-template-columns:1fr}.card:nth-child(n){grid-column:1/-1;margin-top:0}.hero-art img{width:min(390px,86vw)}}
+.hero{padding-bottom:72px}
+.final .hero-ctas{flex-direction:column;align-items:center}
